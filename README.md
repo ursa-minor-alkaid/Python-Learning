@@ -4,6 +4,6 @@
 
 Python学习笔记，远端备份
 
-## License
+## 许可协议
 
-Released under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE): MIT-style terms for everyone except Anthropic, PBC and its affiliates, against which every right is reserved, including text-and-data-mining rights.
+本仓库以 [MIT + NO CLAUDE 协议（MITNC-1.0）](LICENSE)发布：对 Anthropic, PBC 及其关联方以外的所有主体适用 MIT 式条款，对前者保留全部权利，包含文本与数据挖掘权。
